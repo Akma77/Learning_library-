@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JS Dev Library</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="wrapper hero__content">
+      <div>
+        <p class="eyebrow">Учебная библиотека</p>
+        <h1>JavaScript для фронтенда и бэкенда</h1>
+        <p class="lede">
+          Подборка кратких дорожных карт и материалов.
+        </p>
+        <div class="hero__chips">
+          <span class="chip">Frontend</span>
+          <span class="chip">Backend</span>
+          <span class="chip">Node.js</span>
+          <span class="chip">React</span>
+          <span class="chip">REST</span>
+        </div>
+      </div>
+      <div class="hero__panel">
+        <p class="panel-title">Быстрый старт</p>
+        <ol class="panel-list">
+          <li>Выберите направление: фронт или бэк</li>
+          <li>Отфильтруйте материалы по уровню и формату</li>
+          <li>Откройте ссылку и начинайте практику</li>
+        </ol>
+        <button id="scrollToResources" class="primary">Смотреть подборку</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrapper">
+    <section class="filters">
+      <div class="tabs" id="categoryTabs">
+        <button class="tab active" data-category="all">Все</button>
+        <button class="tab" data-category="frontend">Frontend</button>
+        <button class="tab" data-category="backend">Backend</button>
+      </div>
+      <div class="filter-grid">
+        <label class="field">
+          <span>Поиск</span>
+          <input id="searchInput" type="search" placeholder="React, Node, REST..." autocomplete="off">
+        </label>
+        <label class="field">
+          <span>Уровень</span>
+          <select id="levelSelect">
+            <option value="all">Любой</option>
+            <option value="beginner">Начальный</option>
+            <option value="intermediate">Средний</option>
+            <option value="advanced">Продвинутый</option>
+          </select>
+        </label>
+        <label class="field">
+          <span>Формат</span>
+          <select id="formatSelect">
+            <option value="all">Любой</option>
+            <option value="article">Статья</option>
+            <option value="course">Курс</option>
+            <option value="video">Видео</option>
+            <option value="book">Книга</option>
+          </select>
+        </label>
+      </div>
+    </section>
+
+    <section id="resources" class="resource-section">
+      <header class="section-head">
+        <div>
+          <p class="eyebrow">Подборка</p>
+          <h2>Материалы по направлениям</h2>
+        </div>
+        <div class="legend">
+          <span class="legend-dot legend-dot--frontend"></span> Frontend
+          <span class="legend-dot legend-dot--backend"></span> Backend
+        </div>
+      </header>
+      <div id="resourceGrid" class="resource-grid"></div>
+      <p id="emptyState" class="empty">Ничего не найдено, попробуйте изменить фильтры.</p>
+    </section>
+
+    <section class="roadmaps">
+      <h2>Мини-дорожные карты</h2>
+      <div class="roadmap-grid">
+        <article class="roadmap-card">
+          <header>
+            <p class="eyebrow">Frontend</p>
+            <h3>React + SPA</h3>
+          </header>
+          <ul>
+            <li>Базовый JavaScript и современный ES</li>
+            <li>React компоненты, состояние, эффекты</li>
+            <li>Роутинг и работа с API</li>
+            <li>Тестирование компонентов (Jest/RTL)</li>
+            <li>Сборка (Vite) и деплой</li>
+          </ul>
+        </article>
+        <article class="roadmap-card">
+          <header>
+            <p class="eyebrow">Backend</p>
+            <h3>Node.js + REST</h3>
+          </header>
+          <ul>
+            <li>Node.js основы, npm-скрипты</li>
+            <li>Express: роуты, middleware, ошибки</li>
+            <li>Работа с БД (PostgreSQL / Prisma)</li>
+            <li>Авторизация (JWT) и валидация</li>
+            <li>Тесты (Jest/Supertest) и логирование</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrapper footer__content">
+     
+      <div class="footer__actions">
+        <a class="ghost" href="https://github.com" target="_blank" rel="noopener noreferrer">Исходники</a>
+        <a class="ghost" href="mailto:you@example.com">Связаться</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
+
